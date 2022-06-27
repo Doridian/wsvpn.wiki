@@ -36,14 +36,14 @@
                                                                                        └────────────────────────────────────────────┘     │
                                                                                                               △                           │
                                                                                                               └───────────────────────────┘
-                                                                                                                                           
-                                                                                                                                           
-                                                                                                                                           
-                                                                                                                                           
- ┌─────────────────────────┐┌─────────────────────────────────┐                                                                            
- │        WebSocket        ││          WebTransport           │                                                                            
- │                         ││                                 │                                             ┌─────────────────────────────┐
- │  Data = Binary message  ││         Data = Datagram         │                                             │ Filled arrow = VPN packets  │
- │ Control = UTF-8 message ││ Control = Bi-directional stream │                                             │ Hollow arrow = Control flow │
- └─────────────────────────┘└─────────────────────────────────┘                                             └─────────────────────────────┘
+┌─────────────────────────────┐                                                                                                            
+│ Filled arrow = VPN packets  │                                                                                                            
+│ Hollow arrow = Control flow │                                                                                                            
+└─────────────────────────────┘                                                                                                            
+┌─────────────────────────┐┌─────────────────────────────────┐                                                                             
+│        WebSocket        ││          WebTransport           │                                                                             
+│                         ││                                 │                                                                             
+│  Data = Binary message  ││         Data = Datagram         │                                                                             
+│ Control = UTF-8 message ││ Control = Bi-directional stream │                                                                             
+└─────────────────────────┘└─────────────────────────────────┘                                                                             
 ```
