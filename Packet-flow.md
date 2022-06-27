@@ -1,3 +1,4 @@
+```
                                              ┌──────────────┐                                            
 ┌──────────────┐   ┌─────────────┐           │Authenticator │          ┌─────────────┐   ┌──────────────┐
 │    Client    │──▷│  Connector  │───────────┼──────────────┼─────────▷│  Upgrader   │◁──│    Server    │
@@ -45,3 +46,4 @@
 │  Data = Binary message  ││         Data = Datagram         │                                           
 │ Control = UTF-8 message ││ Control = Bi-directional stream │                                           
 └─────────────────────────┘└─────────────────────────────────┘                                           
+```
