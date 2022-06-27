@@ -44,6 +44,7 @@
 │        WebSocket        ││          WebTransport           │                                           
 │                         ││                                 │                                           
 │  Data = Binary message  ││         Data = Datagram         │                                           
-│ Control = UTF-8 message ││ Control = Bi-directional stream │                                           
+│ Control = Text message  ││ Control = Bi-directional stream │                                           
+│   Ping = Ping message   ││         Ping = Datagram         │                                           
 └─────────────────────────┘└─────────────────────────────────┘                                           
 ```
