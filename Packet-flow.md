@@ -45,6 +45,6 @@
 │                         ││                                 │                                           
 │  Data = Binary message  ││         Data = Datagram         │                                           
 │ Control = Text message  ││ Control = Bi-directional stream │                                           
-│   Ping = Ping message   ││         Ping = Datagram         │                                           
+│   Ping = Ping message   ││  Ping = Bi-directional stream   │                                           
 └─────────────────────────┘└─────────────────────────────────┘                                           
 ```
