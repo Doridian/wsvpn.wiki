@@ -15,6 +15,7 @@ tunnel:
 
 server:
     listen: ":9000"
+    enable-http3: true # Specify this if you want to use WebTransport as well
     authenticator:
         type: "htpasswd"
         config: "example.htpasswd" # Filename of a file in htpasswd format. Created as outlined above.
@@ -27,6 +28,7 @@ server:
 ```yaml
 client:
     server: "wss://username:password@example.com:9000"
+    # If you set enable-http3 in the server, you can use "webtransport://" instead of "wss://"
 
     # Optional parameters, normally not necessary!
     tls:
