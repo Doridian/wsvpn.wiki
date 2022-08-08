@@ -17,6 +17,7 @@ server:
 ```yaml
 client:
     server: "wss://example.com:9000"
+    # If you set enable-http3 in the server, you can use "webtransport://" instead of "wss://"
 
     tls:
         key: "client-key.pem" # Filename of a PEM formatted private key
