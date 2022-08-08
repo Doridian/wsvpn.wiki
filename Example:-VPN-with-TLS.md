@@ -8,8 +8,8 @@ tunnel:
 server:
     listen: ":9000"
     tls:
-        key: "key.pem" # This is the filename of a PEM formatted private key
-        certificate: "cert.pem" # This is the filename of a PEM formatted certificate (with chain if applicable)
+        key: "key.pem" # Filename of a PEM formatted private key
+        certificate: "cert.pem" # Filename of a PEM formatted certificate (with chain if applicable)
 ```
 
 # client.yml
