@@ -1,3 +1,5 @@
+## If you need to get a TLS certificate, the easiest way is to go through any public CA, such as LetsEncrypt
+
 # server.yml
 ```yaml
 tunnel:
