@@ -1,4 +1,4 @@
-# This setup requires you to be comfortable with either setting up your own TLS CA, or access to one that will sign client certificates.
+## This setup requires you to be comfortable with either setting up your own TLS CA, or access to one that will sign client certificates.
 
 # server.yml
 ```yaml
