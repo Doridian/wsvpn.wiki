@@ -7,6 +7,7 @@ tunnel:
 
 server:
     listen: ":9000"
+    enable-http3: true # Specify this if you want to use WebTransport as well
     tls:
         key: "key.pem" # Filename of a PEM formatted private key
         certificate: "cert.pem" # Filename of a PEM formatted certificate (with chain if applicable)
