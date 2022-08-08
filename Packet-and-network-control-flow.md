@@ -1,3 +1,4 @@
+```
                                             ┌───────────────┐
 ┌──────────────┐   ┌─────────────┐          │ Authenticator │          ┌─────────────┐   ┌──────────────┐
 │    Client    │──▷│  Connector  │──────────┼───────────────┼─────────▷│  Upgrader   │◁──│    Server    │
@@ -46,3 +47,4 @@
 │ Control = Text message  ││ Control = Bi-directional stream │
 │   Ping = Ping message   ││  Ping = Bi-directional stream   │
 └─────────────────────────┘└─────────────────────────────────┘
+```
