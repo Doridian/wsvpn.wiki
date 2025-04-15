@@ -1,3 +1,5 @@
+Thanks to https://github.com/DeadZombie14 for this guide!
+
 In most other VPN solutions out there you usually have:
 
 - A custom routing table, to allow users to connect to different networks, without rerouting all traffic through the VPN (saving precious latency & bandwidth).
