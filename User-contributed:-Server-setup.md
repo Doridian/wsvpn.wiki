@@ -1,3 +1,5 @@
+Thanks to https://github.com/DeadZombie14 for this guide!
+
 # Setting up your server
 NOTE: I am using a Linux host with systemd here.
 
